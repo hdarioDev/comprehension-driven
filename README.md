@@ -12,6 +12,8 @@ debt**, and it's the technical debt your dashboard isn't measuring.
 ```bash
 npx cdd init          # scaffold the gate + install the git hook
 ```
+<img width="805" height="289" alt="Screenshot 2026-07-02 at 17 32 56" src="https://github.com/user-attachments/assets/f46df5bd-227d-4f92-b718-a99c5c1091f3" />
+
 
 ## How it works — two layers
 
@@ -28,6 +30,7 @@ git commit  →  cdd check   (understand this diff now)
    …
 open PR     →  cdd audit   (verify nothing unexplained is merging)
 ```
+<img width="926" height="613" alt="Screenshot 2026-07-02 at 17 33 59" src="https://github.com/user-attachments/assets/e97c6157-ff4b-4fbb-aed7-685da71c3096" />
 
 ## Commands
 
