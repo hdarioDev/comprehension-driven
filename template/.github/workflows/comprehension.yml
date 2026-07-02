@@ -1,0 +1,18 @@
+name: comprehension gate
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      # Merge gate: fails the PR if any COMPREHENSION_DEBT is open.
+      # Runs without any API key — it only audits the committed ledger + markers.
+      - name: cdd audit
+        run: npx --yes comprehension-driven audit --ci

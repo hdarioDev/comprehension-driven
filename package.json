@@ -1,0 +1,44 @@
+{
+  "name": "comprehension-driven",
+  "version": "0.7.1",
+  "description": "Comprehension-Driven Development — make sure you understand the code the AI wrote before it merges. A comprehension gate for AI-assisted coding: per-commit micro-checks, COMPREHENSION_DEBT tracking, and a CI audit. Zero dependencies.",
+  "type": "module",
+  "bin": {
+    "cdd": "bin/cli.mjs"
+  },
+  "files": [
+    "bin",
+    "template",
+    "README.md",
+    "ATTRIBUTION.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "comprehension-driven-development",
+    "cdd",
+    "comprehension-debt",
+    "spec-driven-development",
+    "ai-code-review",
+    "code-comprehension",
+    "technical-debt",
+    "claude-code",
+    "ai-governance",
+    "cli"
+  ],
+  "author": "Heric",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hdarioDev/comprehension-driven.git"
+  },
+  "homepage": "https://github.com/hdarioDev/comprehension-driven#readme",
+  "bugs": {
+    "url": "https://github.com/hdarioDev/comprehension-driven/issues"
+  },
+  "scripts": {
+    "smoke": "node bin/cli.mjs debt --help >/dev/null && echo ok"
+  }
+}
